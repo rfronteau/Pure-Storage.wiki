@@ -1,10 +1,19 @@
 # check_purestorage.pl
 
-This page describe how to use my plugin to check API Array Pure Storage result.
+This page describe how to use my plugin to check API Array Pure Storage result. It's the first version and It's not a perfect coding work ;-).
+
+I don't test the drive mode and I don't remember if it's finish ;-P
 
 ## Prerequisite
 
 First, Generate an user Token ID on Web interface of Array PureStorage. You need this to talk with API.
+
+**Perl Dependency : **
+* Data::Dumper
+* REST::Client
+* JSON
+* Net::SSL
+* Getopt::Std
 
 ## COMMANDS
 
