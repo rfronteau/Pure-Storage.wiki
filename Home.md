@@ -9,10 +9,10 @@ First, Generate an user Token ID on Web interface of Array PureStorage. You need
 ## COMMANDS
 
 Without Threshold : iostat, bandwidth, array-latency, hardware, drive, alert
-    $USER1$/check_purestorage.pl -H $HOSTADDRESS$ -t $_HOSTTOKEN_ID$ -m $_SERVICEMODE$
+`$USER1$/check_purestorage.pl -H $HOSTADDRESS$ -t $_HOSTTOKEN_ID$ -m $_SERVICEMODE$`
 
 With Threshold : array-size
-    $USER1$/check_purestorage.pl -H $HOSTADDRESS$ -t $_HOSTTOKEN_ID$ -m $_SERVICEMODE$ -w $_SERVICEWARNING$ -c $_SERVICECRITICAL$
+$USER1$/check_purestorage.pl -H $HOSTADDRESS$ -t $_HOSTTOKEN_ID$ -m $_SERVICEMODE$ -w $_SERVICEWARNING$ -c $_SERVICECRITICAL$
 
 ### HARDWARE
 Ce mode permet de contrôler la bonne santé au niveau de : 
